@@ -25,9 +25,9 @@ Unsupported linkers/cards/systems (roughly in priority order):
 ## Index
 
 * [Overview](Overview)
-  * [Graphical interface overview](Graphical interface overview)
-    * [Linker view](Linker view)
-    * [Game view](Game view)
-  * [Flashing ROMs to your card](Flashing ROMs to your card)
-  * [Dumping ROMs from your card](Dumping ROMs from your card)
-  * [Command line reference]
+  * [Graphical interface overview](Graphical_interface_overview)
+    * [Linker view](Linker_view)
+    * [Game view](Game_view)
+  * [Flashing ROMs to your card](Flashing_ROMs_to_your_card)
+  * [Dumping ROMs from your card](Dumping_ROMs_from_your_card)
+  * [Command line reference](Command_line_reference)
