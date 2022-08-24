@@ -31,7 +31,7 @@ Use the menu to perform more uncommon operations or view extra information, like
 
 When you connect a linker to your computer, it will appear in this list. pm2hw does not connect to it automatically, so you will not see much information immediately, simply what linker it is. Once you click the entry, pm2hw will initialize the connection and display information about the cartridge and its contents in the [info pane](#info-pane).
 
-To read about how to use the linker from the info pane, see [here](Linker_view).
+To read about how to use the linker from the info pane, see [[here|Linker view]].
 
 ## Game library
 
@@ -39,7 +39,7 @@ This is a list of the games you have registered in your library. From here, you 
 
 In order to register more games, use the add folder or file options below the library list. Adding a folder will import all the ROMs it finds within it _one time_, it will not automatically import new ROMs added to that folder later.
 
-To read about how to use a game's info pane, see [here](Game_view).
+To read about how to use a game's info pane, see [[here|Game view]].
 
 ## Info pane
 
