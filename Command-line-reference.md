@@ -1,6 +1,6 @@
 First determine how you've installed the application. If you installed the pre-built Windows package, then there will be a `pm2hw.exe` file in the base directory which you should use by either dragging it into a CMD/PowerShell window or by adding the folder to your PATH variable (search `Environment Variables` in your Windows search bar to find the configuration setting).
 
-If you installed via pip you should use `py -m pm2hw` on Windows or `python3 -m pm2hw` on other systems.
+If you installed via pip you should use `py -m pm2hw` on Windows or `python3 -m pm2hw` on other systems. If you want to open the GUI from here, use `pm2hw.gui` instead.
 
 If you installed via pipx and adjusted your PATH variable as it explains, then just `py2hw` is fine.
 
