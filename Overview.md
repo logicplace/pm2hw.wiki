@@ -1,5 +1,3 @@
-# Overview
-
 In this section you will learn about what hardware is available for the Pokémon mini, how they're used, and how to use this software to interact with them, if possible.
 
 ## ROMs and other files
