@@ -3,12 +3,12 @@ When you first started the GUI you were faced with this interface:
 ![image](https://user-images.githubusercontent.com/638105/186287095-b84c8723-9674-42ce-93f7-b2f6fe466019.png)
 
 1. [Menu](#menu)
-2. [Linkers list](#linkers)
-3. [Game library](#library)
+2. [Linkers list](#linkers-list)
+3. [Game library](#game-library)
 4. Add folder to game library
 5. Add ROM game library
 6. Remove game from library
-7. [Info pane](#info)
+7. [Info pane](#info-pane)
 8. Status bar
 
 Click one of the links above to see more on what each component does.
@@ -29,7 +29,7 @@ Use the menu to perform more uncommon operations or view extra information, like
 
 ## Linkers list
 
-When you connect a linker to your computer, it will appear in this list. pm2hw does not connect to it automatically, so you will not see much information immediately, simply what linker it is. Once you click the entry, pm2hw will initialize the connection and display information about the cartridge and its contents in the [info pane](#Info_pane).
+When you connect a linker to your computer, it will appear in this list. pm2hw does not connect to it automatically, so you will not see much information immediately, simply what linker it is. Once you click the entry, pm2hw will initialize the connection and display information about the cartridge and its contents in the [info pane](#info-pane).
 
 To read about how to use the linker from the info pane, see [here](Linker_view).
 
