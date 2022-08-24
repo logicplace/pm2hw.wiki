@@ -1,6 +1,6 @@
 When you first started the GUI you were faced with this interface:
 
-![image](https://user-images.githubusercontent.com/638105/186287095-b84c8723-9674-42ce-93f7-b2f6fe466019.png)
+![image](https://user-images.githubusercontent.com/638105/186289866-26af60e2-941f-4b14-a292-c9cc71cfc8ca.png)
 
 1. [Menu](#menu)
 2. [Linkers list](#linkers-list)
