@@ -23,10 +23,13 @@ pm2hw config --help OPTION
 
 When you use any command which needs to connect to a linker, pm2hw will detect the connected linkers. If there's only one, it will connect to that. If there are multiple, it will ask you to select one (or all). To avoid this selection screen, you may either specify `--all` or `--linker NAME` to skip it.
 
-The valid linker names are:
+```sh
+# List supported linkgs
+pm2hw --linker
 
-* `dittoflash` - DITTO mini Flasher
-* `pokeflash` - PokeFlash
+# Fail if not using a DITTO mini Flasher / select that one if multiple different flashers are connected
+pm2hw --linker dittoflash COMMAND ...
+```
 
 ## Common flags
 
@@ -141,6 +144,15 @@ pm2hw config --set PokeFlash.clock-divisor=1
 
 # Get a description of what "box-languages" is
 pm2hw config --help box-languages
+```
+
+## test
+
+Test if you card is faulty or not. This will erase your card!! It erases your card then performs a read test to check for read consistency. Then it writes random data to your card and verifies whether or not it was successful.
+
+```sh
+# Run the test on the connected card
+pm2hw test
 ```
 
 ## Natural size
