@@ -17,6 +17,7 @@ Unsupported linkers/cards/systems (roughly in priority order):
 * The new DITTO mini linker, whenever it's released
 * [PokeCard512 rev 1](https://github.com/logicplace/pm2hw/issues/15) all versions (how many?)
 * [PokeCard512 rev 2](https://github.com/logicplace/pm2hw/issues/14) versions 1 and 2
+* [PokMini v1.0](https://github.com/logicplace/pm2hw/issues/49)
 * [PokeCard512s via DITTO mini Flasher](https://github.com/logicplace/pm2hw/issues/22)
 * [Pokémon Channel](https://github.com/logicplace/pm2hw/issues/19)
 * [JustBurn's flash card](https://github.com/logicplace/pm2hw/issues/23)
